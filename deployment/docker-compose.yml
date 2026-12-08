@@ -1,0 +1,33 @@
+# TEMPLATE (not executed in this workspace). Run from the PROJECT ROOT:
+#   1. cp backend/.env.production.example backend/.env  (then fill real values)
+#   2. set DATABASE_URL=sqlite:////data/dementia.db in that .env
+#   3. docker compose -f deployment/docker-compose.yml up --build -d
+# Keep backend/.env out of version control. Do not publish patient data.
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: deployment/backend.Dockerfile
+    env_file:
+      - ../backend/.env
+    volumes:
+      - db-data:/data
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: deployment/frontend.Dockerfile
+      args:
+        # Same-origin proxy via nginx; change for a separate API hostname.
+        VITE_API_BASE_URL: /api
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  db-data:

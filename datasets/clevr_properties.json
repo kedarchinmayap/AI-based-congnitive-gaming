@@ -1,0 +1,74 @@
+{
+  "provenance": {
+    "dataset": "CLEVR image-generation properties",
+    "source_url": "https://raw.githubusercontent.com/facebookresearch/clevr-dataset-gen/main/image_generation/data/properties.json",
+    "dataset_page_url": "https://cs.stanford.edu/people/jcjohns/clevr/",
+    "repository_url": "https://github.com/facebookresearch/clevr-dataset-gen",
+    "license_name": "Creative Commons CC BY 4.0 license",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "official_statement": "All data is released under the Creative Commons CC BY 4.0 license.",
+    "attribution": "Johnson, Hariharan, van der Maaten, Fei-Fei, Zitnick and Girshick. CLEVR: A Diagnostic Dataset for Compositional Language and Elementary Visual Reasoning. CVPR 2017. https://cs.stanford.edu/people/jcjohns/clevr/",
+    "extraction_date": "2026-11-17",
+    "notes": [
+      "Values are copied unchanged from the official properties.json file.",
+      "No CLEVR images are vendored in this repository."
+    ]
+  },
+  "properties": {
+    "shapes": {
+      "cube": "SmoothCube_v2",
+      "sphere": "Sphere",
+      "cylinder": "SmoothCylinder"
+    },
+    "colors": {
+      "gray": [
+        87,
+        87,
+        87
+      ],
+      "red": [
+        173,
+        35,
+        35
+      ],
+      "blue": [
+        42,
+        75,
+        215
+      ],
+      "green": [
+        29,
+        105,
+        20
+      ],
+      "brown": [
+        129,
+        74,
+        25
+      ],
+      "purple": [
+        129,
+        38,
+        192
+      ],
+      "cyan": [
+        41,
+        208,
+        208
+      ],
+      "yellow": [
+        255,
+        238,
+        51
+      ]
+    },
+    "materials": {
+      "rubber": "Rubber",
+      "metal": "MyMetal"
+    },
+    "sizes": {
+      "large": 0.7,
+      "small": 0.35
+    }
+  }
+}
